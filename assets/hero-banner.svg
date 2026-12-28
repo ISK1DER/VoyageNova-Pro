@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#041E30"/>
+      <stop offset="52%" stop-color="#0C4A6E"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="88%" r="40%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="28" fill="url(#glow1)"/>
+  <rect width="1280" height="360" rx="28" fill="url(#glow2)"/>
+  <rect x="0" y="348" width="1280" height="12" rx="6" fill="url(#coral)"/>
+
+  <!-- Subtle flight arc -->
+  <path d="M880 285 Q1060 95 1230 140" fill="none" stroke="#BAE6FD" stroke-opacity="0.22" stroke-width="3" stroke-dasharray="10 10"/>
+  <circle cx="1055" cy="180" r="115" fill="none" stroke="#7DD3FC" stroke-opacity="0.12" stroke-width="2"/>
+  <circle cx="1055" cy="180" r="78" fill="none" stroke="#FDBA74" stroke-opacity="0.16" stroke-width="2"/>
+
+  <!-- Embedded Logo Icon -->
+  <g transform="translate(56, 62)">
+    <rect width="104" height="104" rx="24" fill="#073654" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2"/>
+    <circle cx="52" cy="54" r="32" fill="none" stroke="#BAE6FD" stroke-width="3.5" stroke-opacity="0.45"/>
+    <path d="M21 72 Q38 64 52 71 T83 69" fill="none" stroke="#F59E0B" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="81,22 23,49 51,53" fill="#FFFFFF"/>
+    <polygon points="81,22 51,53 58,80" fill="url(#coral)"/>
+    <circle cx="81" cy="21" r="3.5" fill="#FBBF24"/>
+  </g>
+
+  <!-- Eyebrow pill -->
+  <g transform="translate(184, 62)">
+    <rect width="465" height="32" rx="16" fill="#EA580C" fill-opacity="0.22" stroke="#FB923C" stroke-opacity="0.65"/>
+    <text x="232" y="21" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FED7AA" letter-spacing="1.2">NOVASUITE • AGENCES CAT. A &amp; B • VERSION 1.0.0</text>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="184" y="144" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="900" fill="#FFFFFF">VoyageNova <tspan fill="#FBBF24">Pro</tspan></text>
+  <text x="58" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#E0F2FE">Billetterie PNR • Omra &amp; Hajj • Réseau Multi-Bureaux • Caisse Multi-Devises • TEIF 1.8.8</text>
+  <text x="58" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#BAE6FD">100 % hors-ligne en réseau local LAN — Conçue pour les agences de voyages en Tunisie et à l'international.</text>
+
+  <!-- 4 KPI Badges -->
+  <g transform="translate(56, 274)">
+    <rect x="0" y="0" width="215" height="50" rx="14" fill="#FFFFFF" fill-opacity="0.11" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="107" y="22" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FBBF24">&lt; 30 ms LAN</text>
+    <text x="107" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E0F2FE">SQLite WAL + FTS5 hors-ligne</text>
+
+    <rect x="232" y="0" width="215" height="50" rx="14" fill="#FFFFFF" fill-opacity="0.11" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="339" y="22" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#7DD3FC">4 Devises BigInt</text>
+    <text x="339" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E0F2FE">TND • EUR • USD • SAR exacts</text>
+
+    <rect x="464" y="0" width="215" height="50" rx="14" fill="#FFFFFF" fill-opacity="0.11" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="571" y="22" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FDBA74">FR / AR RTL / EN</text>
+    <text x="571" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E0F2FE">Interfaces, alertes &amp; PDFs</text>
+
+    <rect x="696" y="0" width="225" height="50" rx="14" fill="#FFFFFF" fill-opacity="0.11" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="808" y="22" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#86EFAC">AES-256-GCM</text>
+    <text x="808" y="39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E0F2FE">Coffre passeports &amp; .voybackup</text>
+  </g>
+
+  <!-- Right showcase pill -->
+  <g transform="translate(998, 86)">
+    <rect width="226" height="176" rx="22" fill="#041E30" fill-opacity="0.65" stroke="#7DD3FC" stroke-opacity="0.35"/>
+    <text x="113" y="42" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7DD3FC" letter-spacing="1">ESSAI INTÉGRAL</text>
+    <text x="113" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="900" fill="#FBBF24">30 J</text>
+    <text x="113" y="118" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">0 DT • Sans CB</text>
+    <line x1="34" y1="134" x2="192" y2="134" stroke="#FFFFFF" stroke-opacity="0.2"/>
+    <text x="113" y="156" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#BAE6FD">Mode Démo 1-clic inclus</text>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <rect width="1200" height="420" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="36" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="900" fill="#041E30">Les 6 Points Forts Décisifs — Inclus dès la Formule Solo (1 PC)</text>
+  <line x1="36" y1="56" x2="1164" y2="56" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(36, 78)">
+      <rect width="360" height="146" rx="18" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.8"/>
+      <rect x="18" y="18" width="44" height="30" rx="9" fill="#0C4A6E"/>
+      <text x="40" y="38" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="900" fill="#FFFFFF">01</text>
+      <text x="74" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#0F172A">Omra &amp; Hajj Complet</text>
+      <text x="18" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Campagnes, quotas, suivi visas &amp; billets</text>
+      <text x="18" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Rooming List Makkah / Médine (H/F &amp; Familles)</text>
+      <text x="18" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  5 exports : PDF, Excel .xlsx, Badges QR, Bagages</text>
+    </g><g transform="translate(420, 78)">
+      <rect width="360" height="146" rx="18" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1.8"/>
+      <rect x="18" y="18" width="44" height="30" rx="9" fill="#EA580C"/>
+      <text x="40" y="38" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="900" fill="#FFFFFF">02</text>
+      <text x="74" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#0F172A">Réseau Multi-Bureaux</text>
+      <text x="18" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Siège Tunis ↔ Sousse / Sfax / Djerba</text>
+      <text x="18" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Sync HMAC-SHA256 + paquet .vnbranchsync</text>
+      <text x="18" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Transferts passeports, quotas &amp; messagerie</text>
+    </g><g transform="translate(804, 78)">
+      <rect width="360" height="146" rx="18" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.8"/>
+      <rect x="18" y="18" width="44" height="30" rx="9" fill="#0284C7"/>
+      <text x="40" y="38" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="900" fill="#FFFFFF">03</text>
+      <text x="74" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#0F172A">Coffre Passeports AES-256</text>
+      <text x="18" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Fiches 360° clients, familles &amp; B2B</text>
+      <text x="18" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Scans Passeport, CIN, Visa &amp; Vaccin chiffrés</text>
+      <text x="18" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Alerte auto bloquante si expiration &lt; 6 mois</text>
+    </g><g transform="translate(36, 242)">
+      <rect width="360" height="146" rx="18" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.8"/>
+      <rect x="18" y="18" width="44" height="30" rx="9" fill="#0F766E"/>
+      <text x="40" y="38" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="900" fill="#FFFFFF">04</text>
+      <text x="74" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#0F172A">Billetterie &amp; Devis VIP</text>
+      <text x="18" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  PNR multi-segments, hôtels, transferts &amp; visas</text>
+      <text x="18" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Devis Éco / Confort / VIP convertis en 1 clic</text>
+      <text x="18" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Vouchers &amp; confirmations PDF sans fuite coût</text>
+    </g><g transform="translate(420, 242)">
+      <rect width="360" height="146" rx="18" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.8"/>
+      <rect x="18" y="18" width="44" height="30" rx="9" fill="#B45309"/>
+      <text x="40" y="38" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="900" fill="#FFFFFF">05</text>
+      <text x="74" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#0F172A">Caisse, Tranches &amp; TEIF</text>
+      <text x="18" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Espèces, Chèque, Traite, Virement, Carte, D17</text>
+      <text x="18" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Tranches DT exactes + factures FA / AV SHA-256</text>
+      <text x="18" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  TVA marge 19 %, TEIF 1.8.8, Clôture Z &amp; ZIP</text>
+    </g><g transform="translate(804, 242)">
+      <rect width="360" height="146" rx="18" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.8"/>
+      <rect x="18" y="18" width="44" height="30" rx="9" fill="#1D4ED8"/>
+      <text x="40" y="38" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="900" fill="#FFFFFF">06</text>
+      <text x="74" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" fill="#0F172A">WhatsApp 0 DT, /tv &amp; /pwa</text>
+      <text x="18" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Rappels tranches, J-3 &amp; promos sans API payante</text>
+      <text x="18" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Écran TV Vitrine (/tv) diaporama + QR WhatsApp</text>
+      <text x="18" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">✓  Companion PWA scan passeports &amp; listes groupe</text>
+    </g>
+</svg>

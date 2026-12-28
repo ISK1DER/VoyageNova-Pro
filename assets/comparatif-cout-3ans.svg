@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380">
+  <rect width="1200" height="380" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="38" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="900" fill="#041E30">Comparatif Coût Total sur 3 Ans — Agence Duo (2 Postes LAN)</text>
+  <text x="38" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">En Dinars Tunisiens (DT) — Tout inclus dès la formule Solo, sans abonnement en devises ni frais cachés par dossier.</text>
+
+  <!-- Bars -->
+  <g transform="translate(38, 98)">
+    <!-- Bar 1 -->
+    <text x="0" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0C4A6E">VoyageNova Pro — À vie (Duo 2 PC)</text>
+    <rect x="330" y="2" width="195" height="28" rx="9" fill="#0C4A6E"/>
+    <text x="538" y="21" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="900" fill="#0C4A6E">1 450 DT   (Économie jusqu'à -75 %)</text>
+
+    <!-- Bar 2 -->
+    <text x="0" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0284C7">VoyageNova Pro — Annuel (3 × 490 DT)</text>
+    <rect x="330" y="50" width="202" height="28" rx="9" fill="#0284C7"/>
+    <text x="545" y="69" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="900" fill="#0284C7">1 470 DT   (&lt; 41 DT / mois)</text>
+
+    <!-- Bar 3 -->
+    <text x="0" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#475569">Logiciels d'agence classiques (3 ans)</text>
+    <rect x="330" y="98" width="540" height="28" rx="9" fill="#F59E0B"/>
+    <text x="884" y="117" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#B45309">3 500 – 5 500 DT</text>
+
+    <!-- Bar 4 -->
+    <text x="0" y="164" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#475569">Solutions Cloud / SaaS en devises (3 ans)</text>
+    <rect x="330" y="146" width="730" height="28" rx="9" fill="#DC2626"/>
+    <text x="1072" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#991B1B">4 800–8 500 DT</text>
+  </g>
+
+  <!-- Included at 0 DT strip -->
+  <g transform="translate(38, 294)">
+    <rect width="1124" height="62" rx="16" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.5"/>
+    <text x="24" y="26" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0C4A6E" letter-spacing="0.8">INCLUS À 0 DT DÈS LA FORMULE SOLO :</text>
+    <text x="24" y="46" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">✓ Omra &amp; Hajj + Rooming List    ✓ Réseau Multi-Bureaux    ✓ XML TEIF 1.8.8    ✓ Écran TV (/tv)    ✓ Companion PWA (/pwa)    ✓ WhatsApp 0 DT    ✓ .voybackup AES-256</text>
+  </g>
+</svg>

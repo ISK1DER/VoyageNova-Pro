@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380">
+  <defs>
+    <linearGradient id="hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#041E30"/>
+      <stop offset="100%" stop-color="#0C4A6E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="380" rx="22" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="58" rx="22" fill="url(#hdr)"/>
+  <rect x="0" y="34" width="1200" height="24" fill="url(#hdr)"/>
+  <text x="36" y="37" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">Architecture Souveraine — Réseau Multi-Bureaux LAN, TV/PWA &amp; Sécurité AES-256</text>
+
+  <!-- Box 1: Siège Tunis -->
+  <g transform="translate(36, 92)">
+    <rect width="290" height="246" rx="18" fill="#FFFFFF" stroke="#0C4A6E" stroke-width="2.5"/>
+    <rect x="0" y="0" width="290" height="44" rx="16" fill="#0C4A6E"/>
+    <text x="145" y="28" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">SIÈGE PRINCIPAL (TUNIS)</text>
+    <text x="20" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Base locale SQLite WAL + FTS5</text>
+    <text x="20" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">• 60 tables métier (&lt; 30 ms)</text>
+    <text x="20" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">• Coffre-fort passeports AES-256</text>
+    <text x="20" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">• Serveur LAN multi-postes</text>
+    <text x="20" y="164" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">• RBAC 4 rôles + Journal d'audit</text>
+    <rect x="20" y="186" width="250" height="42" rx="10" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <text x="145" y="205" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#0C4A6E">LICENCE ED25519 (NOVA1)</text>
+    <text x="145" y="220" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#0284C7">Mode Lecture Seule garanti à vie</text>
+  </g>
+
+  <!-- Arrow 1 <-> 2 -->
+  <line x1="332" y1="196" x2="424" y2="196" stroke="#EA580C" stroke-width="3" stroke-dasharray="6 5"/>
+  <polygon points="428,196 416,189 416,203" fill="#EA580C"/>
+  <polygon points="328,196 340,189 340,203" fill="#EA580C"/>
+  <text x="378" y="182" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#EA580C">HMAC-SHA256</text>
+  <text x="378" y="216" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#9A3412">.vnbranchsync</text>
+
+  <!-- Box 2: Succursales -->
+  <g transform="translate(432, 92)">
+    <rect width="270" height="246" rx="18" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.2"/>
+    <rect x="0" y="0" width="270" height="44" rx="16" fill="#EA580C"/>
+    <text x="135" y="28" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">SUCCURSALES TUNISIE</text>
+    <text x="20" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Sousse • Sfax • Djerba • ...</text>
+    <text x="20" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">• Fonctionnement 100 % autonome</text>
+    <text x="20" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">• Dossiers préfixés sans collision</text>
+    <text x="20" y="144" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">• Transfert passeports vers Siège</text>
+    <text x="20" y="166" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">• Quotas Omra &amp; remises caisse</text>
+    <rect x="20" y="186" width="230" height="42" rx="10" fill="#FFF7ED" stroke="#FED7AA"/>
+    <text x="135" y="205" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#C2410C">SYNC EN LIGNE OU HORS-LIGNE</text>
+    <text x="135" y="220" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#9A3412">Messagerie interne inter-agences</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="708" y1="158" x2="764" y2="158" stroke="#0284C7" stroke-width="3"/>
+  <polygon points="768,158 756,151 756,165" fill="#0284C7"/>
+  <line x1="708" y1="278" x2="764" y2="278" stroke="#059669" stroke-width="3"/>
+  <polygon points="768,278 756,271 756,285" fill="#059669"/>
+
+  <!-- Box 3a: TV & PWA -->
+  <g transform="translate(774, 92)">
+    <rect width="390" height="114" rx="18" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <text x="22" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0284C7">EXTENSIONS TERRAIN LAN (0 DT)</text>
+    <text x="22" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Écran TV Vitrine (/tv) : Diaporama + QR WhatsApp + Refresh 30s</text>
+    <text x="22" y="79" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Companion PWA (/pwa) : Scan passeports AES-256 + PIN 6 chiffres</text>
+    <text x="22" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#475569">Listes de groupe Omra &amp; Circuits pour accompagnateurs (appel / WA 1-clic)</text>
+  </g>
+
+  <!-- Box 3b: Cloud Backup -->
+  <g transform="translate(774, 224)">
+    <rect width="390" height="114" rx="18" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <text x="22" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#059669">SAUVEGARDE ANTI-CRASH &amp; RÉCUPÉRATION</text>
+    <text x="22" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Archives .voybackup chiffrées AES-256-GCM à chaud</text>
+    <text x="22" y="79" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#475569">• Réplication OneDrive / Google Drive sous votre contrôle</text>
+    <text x="22" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#475569">• Récupération hors-ligne (Code Maître + Fiche PDF + NOVARST1)</text>
+  </g>
+</svg>
