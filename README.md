@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="VoyageNova Pro v1.0.6 — Suite Complète pour Agences de Voyages, Omra & Hajj & Multi-Bureaux" width="100%" />
+<img src="./assets/hero-banner.svg" alt="VoyageNova Pro v1.0.7 — Suite Complète pour Agences de Voyages, Omra & Hajj & Multi-Bureaux" width="100%" />
 
 <br /><br />
 
-[![Télécharger v1.0.6](https://img.shields.io/github/v/release/ISK1DER/VoyageNova-Pro?label=T%C3%A9l%C3%A9charger%20VoyageNova%20Pro&style=for-the-badge&color=0c4a6e)](https://github.com/ISK1DER/VoyageNova-Pro/releases/latest)
+[![Télécharger v1.0.7](https://img.shields.io/github/v/release/ISK1DER/VoyageNova-Pro?label=T%C3%A9l%C3%A9charger%20VoyageNova%20Pro&style=for-the-badge&color=0c4a6e)](https://github.com/ISK1DER/VoyageNova-Pro/releases/latest)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%20%2F%2011-64%20bits%20LAN-041e30?style=for-the-badge&logo=windows)](https://github.com/ISK1DER/VoyageNova-Pro/releases/latest)
 [![100 % Tunisie](https://img.shields.io/badge/100%25%20Tunisie-DT%20%E2%80%A2%20Omra%20%E2%80%A2%20TEIF%201.8.8-ea580c?style=for-the-badge)](https://github.com/ISK1DER/VoyageNova-Pro/releases/latest)
 [![Essai 30 jours](https://img.shields.io/badge/Essai%20Gratuit-30%20Jours%20%E2%80%A2%200%20DT-059669?style=for-the-badge)](https://github.com/ISK1DER/VoyageNova-Pro/releases/latest)
@@ -16,7 +16,7 @@
 </h3>
 
 <p>
-  <a href="https://github.com/ISK1DER/VoyageNova-Pro/releases/latest"><strong>⬇️ Télécharger v1.0.6 (Windows)</strong></a>
+  <a href="https://github.com/ISK1DER/VoyageNova-Pro/releases/latest"><strong>⬇️ Télécharger v1.0.7 (Windows)</strong></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="https://novasuite-apps.com"><strong>📄 Portail &amp; Brochure PDF</strong></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
@@ -30,7 +30,7 @@
   &nbsp;|&nbsp;
   <a href="#-comparatif-avec-les-autres-solutions-du-marché">📊 Comparatif Marché</a>
   &nbsp;|&nbsp;
-  <a href="#-aperçus-réels-de-lapplication-v106">💻 Vrais Écrans</a>
+  <a href="#-aperçus-réels-de-lapplication-v107">💻 Vrais Écrans</a>
   &nbsp;|&nbsp;
   <a href="#-tous-les-modules-inclus-dès-la-formule-solo">🧩 Modules</a>
   &nbsp;|&nbsp;
@@ -50,7 +50,7 @@
 ## ⭐ Pourquoi VoyageNova Pro ? — Les 6 Points Forts Décisifs
 
 <p align="center">
-  <img src="./assets/points-forts-grille.svg" alt="Les 6 points forts décisifs de VoyageNova Pro v1.0.6" width="100%" />
+  <img src="./assets/points-forts-grille.svg" alt="Les 6 points forts décisifs de VoyageNova Pro v1.0.7" width="100%" />
 </p>
 
 > [!IMPORTANT]
@@ -58,7 +58,7 @@
 
 ---
 
-## 🆕 Nouveautés Majeures (v1.0.1 → v1.0.6)
+## 🆕 Nouveautés Majeures (v1.0.1 → v1.0.7)
 
 - **Design éditorial NovaSuite & ergonomie avancée** : thèmes clair/sombre, `ThemeEngine` personnalisable, **logo d’agence affiché partout** (barre latérale, PDF, `/tv`), bouton confidentialité **`F9`** (masquage instantané des montants), indicateur **`Réseau LAN`** en direct et aide contextuelle **`i`** (**FR / AR RTL / EN**) sur chaque écran.
 - **Aperçu PDF A4 natif Chromium & impression directe** : Devis multi-options, Vouchers, Confirmations, Factures, Badges QR Omra et Étiquettes bagages au format A4 impeccable.
@@ -76,7 +76,7 @@
   <img src="./assets/comparatif-cout-3ans.svg" alt="Comparatif Coût Total sur 3 Ans en DT et Équipements Inclus à 0 DT" width="100%" />
 </p>
 
-| Critère Décisif | **VoyageNova Pro v1.0.6** | **Solutions Cloud en devises** | **Logiciels Desktop classiques** |
+| Critère Décisif | **VoyageNova Pro v1.0.7** | **Solutions Cloud en devises** | **Logiciels Desktop classiques** |
 | :--- | :---: | :---: | :---: |
 | **Fonctionnement hors-ligne & réseau LAN (`< 30 ms`)** | ✅ **100 % autonome (SQLite WAL)** | ❌ Coupé sans connexion Internet | ⚠️ Souvent monoposte ou lent |
 | **Module Omra & Hajj natif (Rooming List + Visas)** | ✅ **Auto-Rooming H/F + 5 exports** | 💰 Module payant / complexe | ❌ Excel manuel |
@@ -96,38 +96,38 @@
 
 ---
 
-## 💻 Aperçus Réels de l’Application (v1.0.6)
+## 💻 Aperçus Réels de l’Application (v1.0.7)
 
-*Captures réalisées directement depuis l’application réelle **VoyageNova Pro v1.0.6** (Mode Démo 1-clic : 4 bureaux Tunisie, 20 clients, 2 campagnes Omra, 15 dossiers, 10 factures).*
+*Captures réalisées directement depuis l’application réelle **VoyageNova Pro v1.0.7** (Mode Démo 1-clic : 4 bureaux Tunisie, 20 clients, 2 campagnes Omra, 15 dossiers, 10 factures).*
 
 ### 1. Tableau de Bord Exécutif & Comparatif Multi-Bureaux (`DT`)
 *CA du mois, marge nette réelle, départs de la semaine, tranches en retard, alertes passeports `< 6 mois`, graphique CA/Marge et comparatif inter-agences cliquable.*
 <p align="center">
-  <img src="./assets/app-dashboard.png" alt="Tableau de bord réel VoyageNova Pro v1.0.6 en Dinar Tunisien" width="100%" />
+  <img src="./assets/app-dashboard.png" alt="Tableau de bord réel VoyageNova Pro v1.0.7 en Dinar Tunisien" width="100%" />
 </p>
 
 ### 2. Module Spécial Omra & Hajj — Rooming List Makkah / Médine & 5 Exports
 *Campagnes et quotas en direct, suivi administratif complet (passeport, photo, vaccin, visa, billet), Rooming List intelligente (regroupement familial + séparation H/F), Auto-Rooming 1-clic et 5 exports (PDF, Excel `.xlsx`, Badges QR, Étiquettes bagages, Convocation).*
 <p align="center">
-  <img src="./assets/app-omra.png" alt="Module Omra & Hajj et Rooming List réel VoyageNova Pro v1.0.6" width="100%" />
+  <img src="./assets/app-omra.png" alt="Module Omra & Hajj et Rooming List réel VoyageNova Pro v1.0.7" width="100%" />
 </p>
 
 ### 3. Réseau Multi-Bureaux & Liaison Inter-Agences (Siège ↔ Succursales)
 *Pilotage des bureaux en Tunisie (Tunis, Sousse, Sfax, Djerba), synchronisation signée HMAC-SHA256 ou paquet chiffré `.vnbranchsync`, transferts (passeports vers le Siège, quotas Omra, remises caisse) et messagerie interne.*
 <p align="center">
-  <img src="./assets/app-branches.png" alt="Réseau multi-bureaux et liaison inter-agences réel VoyageNova Pro v1.0.6" width="100%" />
+  <img src="./assets/app-branches.png" alt="Réseau multi-bureaux et liaison inter-agences réel VoyageNova Pro v1.0.7" width="100%" />
 </p>
 
 ### 4. Caisse Multi-Devises, Tranches DT, Facturation TN & El Fatoora TEIF 1.8.8
 *Encaissements rapides (`< 30 ms` : Espèces, Chèque, Traite, Virement, Carte, D17), échéanciers exacts au millime près, factures/avoirs inviolables SHA-256 (TVA sur marge 19 %, TVA 7 % / 19 %, Timbre, RAS, XML TEIF 1.8.8), Clôture Z et export comptable `CSV + ZIP`.*
 <p align="center">
-  <img src="./assets/app-finance.png" alt="Caisse multi-devises, tranches DT et facturation TEIF 1.8.8 réel VoyageNova Pro v1.0.6" width="100%" />
+  <img src="./assets/app-finance.png" alt="Caisse multi-devises, tranches DT et facturation TEIF 1.8.8 réel VoyageNova Pro v1.0.7" width="100%" />
 </p>
 
 ### 5. Écran TV Vitrine (`/tv` HDMI & Smart TV Wi-Fi)
 *Diaporama plein écran multi-thèmes (`Océan` / `Coucher de soleil` / `Émeraude`) avec logo agence, licence ONTT/IATA, horloge temps réel, bandeau défilant, **QR Code WhatsApp** et rafraîchissement live toutes les 30 secondes.*
 <p align="center">
-  <img src="./assets/app-ecran-tv.png" alt="Écran TV vitrine réel VoyageNova Pro v1.0.6" width="100%" />
+  <img src="./assets/app-ecran-tv.png" alt="Écran TV vitrine réel VoyageNova Pro v1.0.7" width="100%" />
 </p>
 
 ### Architecture Souveraine : Multi-Bureaux LAN, TV/PWA, Cloud Anti-Crash & Sécurité Ed25519
@@ -177,7 +177,7 @@
 
 | 1. Télécharger & Personnaliser | 2. Tester sans Risque (`0 DT`) | 3. Activer Votre Licence |
 | :--- | :--- | :--- |
-| Rendez-vous sur **[Releases → Dernière version](https://github.com/ISK1DER/VoyageNova-Pro/releases/latest)** et téléchargez **`VoyageNova-Pro-Setup-1.0.6.exe`**.<br /><br />Renseignez votre **Licence ONTT**, votre **Code IATA** et le **logo de votre agence** dès le 1ᵉʳ écran : ils s’appliquent automatiquement à l’app, à vos PDF et à votre Écran TV. | Profitez de **30 jours complets sans carte bancaire**.<br /><br />Activez le **Mode Démo 1-clic** (4 bureaux, 20 clients, 2 campagnes Omra, 15 dossiers, 10 factures & tranches) pour manipuler tous les écrans sans polluer votre vraie base. | Dans le menu **Paramètres → Licence**, envoyez votre **Code Machine** sur WhatsApp (ou par e-mail).<br /><br />Collez votre clé signée **Ed25519 (`NOVA1`)** : les données Démo sont purgées proprement et **100 % de vos vraies données sont conservées.** |
+| Rendez-vous sur **[Releases → Dernière version](https://github.com/ISK1DER/VoyageNova-Pro/releases/latest)** et téléchargez **`VoyageNova-Pro-Setup-1.0.7.exe`**.<br /><br />Renseignez votre **Licence ONTT**, votre **Code IATA** et le **logo de votre agence** dès le 1ᵉʳ écran : ils s’appliquent automatiquement à l’app, à vos PDF et à votre Écran TV. | Profitez de **30 jours complets sans carte bancaire**.<br /><br />Activez le **Mode Démo 1-clic** (4 bureaux, 20 clients, 2 campagnes Omra, 15 dossiers, 10 factures & tranches) pour manipuler tous les écrans sans polluer votre vraie base. | Dans le menu **Paramètres → Licence**, envoyez votre **Code Machine** sur WhatsApp (ou par e-mail).<br /><br />Collez votre clé signée **Ed25519 (`NOVA1`)** : les données Démo sont purgées proprement et **100 % de vos vraies données sont conservées.** |
 
 > [!NOTE]
 > **Information importante — Écran bleu Windows SmartScreen (`.exe` direct) :**  
@@ -244,6 +244,6 @@ Aucune donnée n’est jamais effacée ni prise en otage. Votre base locale rest
 
 <br />
 
-<sub><strong>VoyageNova Pro v1.0.6</strong> — Édité par <strong>NovaSuite Software</strong>. Conçu pour la souveraineté numérique, la rapidité métier et la conformité des agences de voyages et opérateurs Omra &amp; Hajj.</sub>
+<sub><strong>VoyageNova Pro v1.0.7</strong> — Édité par <strong>NovaSuite Software</strong>. Conçu pour la souveraineté numérique, la rapidité métier et la conformité des agences de voyages et opérateurs Omra &amp; Hajj.</sub>
 
 </div>
